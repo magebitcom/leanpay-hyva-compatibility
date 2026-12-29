@@ -59,13 +59,13 @@ class Installments implements ArgumentInterface
     }
 
     /**
-     * Get current product ID
+     * Get current product ID, 0 on pages without a product such as the checkout
      *
      * @return int
      */
     public function getProductId(): int
     {
-        return (int)$this->currentProduct->get()?->getId();
+        return $this->currentProduct->exists() ? (int)$this->currentProduct->get()->getId() : 0;
     }
 
     /**

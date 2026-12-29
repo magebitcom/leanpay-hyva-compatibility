@@ -14,6 +14,9 @@ Each release note file is named after the module version it documents, for examp
 
 ## Recent Releases
 
+### [2026-12-29 - 0.3.1: Installment calculator on Hyvä Checkout](./0.3.1.md)
+The installment calculator opens on Hyvä Checkout again; since 0.3.0 the arrow next to the installment price did nothing there. Recommended for every shop that uses Hyvä Checkout with 0.3.0.
+
 ### [2026-10-13 - 0.3.0: Selected variant promotion on the product page](./0.3.0.md)
 The product page installment badge now shows the selected configurable variant's Leanpay promotion, with the parent's as fallback, including the AJAX fallback and quick variant switching. Requires leanpay/payment 0.18.0 or newer.
 
